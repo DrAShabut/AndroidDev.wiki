@@ -1,4 +1,5 @@
 Integrate Git into the project and push a project to a GitHub repo
+
 Download GitHub and then install it.
 Go to Android Studio and click on File
 Click on Settings and then click on Git as shown below
