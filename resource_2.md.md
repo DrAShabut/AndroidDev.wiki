@@ -1,3 +1,4 @@
+Understanding the UI Elements in Android
 1. ImageView
 •	Used to display an image in the app.
 •	Supports multiple image formats (.png, .jpg, .gif, etc.).
